@@ -13,6 +13,4 @@ The analysis evaluates **180–260°C** and compares HTC against conventional th
 
 ## Notes on AI-Assisted Development
 
-This project was developed with AI assistance (ChatGPT) for topic brainstorming, planning, pseudocode, Python implementation, and report review. The base case was checked by rerunning the code and by independent hand calculation at 180°C (**m_hc = 24.80 kg**, **E_hc = 607.60 MJ**, **E_net = 583.51 MJ**).
-
-The guiding principle throughout: **every model produced with AI assistance must be explainable and reproducible by the authors without it.**
+This project was developed with AI assistance for topic brainstorming, planning, pseudocode, Python implementation, and report review. The base case was checked by rerunning the code and by independent hand calculation at 180°C (**m_hc = 24.80 kg**, **E_hc = 607.60 MJ**, **E_net = 583.51 MJ**).
