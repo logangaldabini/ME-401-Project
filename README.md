@@ -1,4 +1,4 @@
-HTC of Spent Coffee Grounds: Engineering Analysis Project
+#HTC of Spent Coffee Grounds: Engineering Analysis Project
 
 ME 401: Engineering Systems and Applications (Track B: Hydrothermal Carbonization) Logan Galdabini and Caleb Larson | Boise State University | November 29, 2026
 
